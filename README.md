@@ -1,8 +1,8 @@
 # Hi, I'm Andrey Primak
 
-ML Engineer and Python engineer based in Moscow.
+ML Engineer and Software engineer based in Moscow.
 
-I have worked in software development since 2022, building Python models for aircraft systems, data exchange algorithms, database-backed applications, and internal engineering tools. I am currently completing a Master's degree in Data Science at HSE University.
+I have worked in software development since 2022, building Python models for aircraft systems, data exchange algorithms, database-backed applications, and internal engineering tools. I am currently completing a Master's degree in Data Science at HSE University and have Bachelor degree as an Enginer of Aviation Systems.
 
 My current focus is applied ML engineering: taking a model or algorithm from data preparation to an API, interface, and reproducible engineering workflow.
 
