@@ -12,4 +12,4 @@ DevTrace ranks Python functions by their similarity to a requirement. Engineers 
 
 ---
 
-[HSE Study Team](https://github.com/HSE-Study-Team) · [Email](mailto:andreyprimak903@gmail.com) · [Telegram](https://t.me/andreyprimak)
+[HSE Study Team](https://github.com/HSE-Study-Team) · [Email](mailto:andreyprimak903@gmail.com) · [Telegram](https://t.me/asprimak)
